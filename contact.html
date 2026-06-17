@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapcsolat és időpontfoglalás | Butterfly Matt Barbershop</title>
+    <meta name="description" content="Foglalj időpontot a Butterfly Matt Barbershopba. Kapcsolat, nyitvatartás, cím, telefonszám és időpontfoglalási űrlap.">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span class="logo-mark">B</span>
+                <span class="logo-text">Butterfly Matt</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Menü megnyitása">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="services.html">Szolgáltatások</a></li>
+                <li><a href="pricing.html">Árak</a></li>
+                <li><a href="barbers.html">Barberek</a></li>
+                <li><a href="gallery.html">Galéria</a></li>
+                <li><a href="contact.html" class="active">Kapcsolat</a></li>
+            </ul>
+
+            <a href="contact.html" class="nav-cta">Időpontfoglalás</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-hero section-padding">
+            <div class="container page-hero-grid">
+                <div class="page-hero-content">
+                    <p class="section-label">Kapcsolat</p>
+                    <h1>Foglalj időpontot egy friss vágásra</h1>
+                    <p>
+                        Írd meg, milyen szolgáltatást szeretnél, melyik nap lenne megfelelő,
+                        és hamarosan visszajelzünk az elérhető időpontokkal.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#bookingForm" class="btn btn-primary">Űrlap kitöltése</a>
+                        <a href="tel:+3612345678" class="btn btn-secondary">Telefonálok</a>
+                    </div>
+                </div>
+
+                <div class="page-hero-image">
+                    <img src="images/interior.png" alt="Butterfly Matt Barbershop prémium szalonbelső">
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section section-padding">
+            <div class="container contact-grid">
+
+                <div class="contact-info">
+                    <p class="section-label">Elérhetőség</p>
+                    <h2>Itt találsz minket</h2>
+                    <p>
+                        A Butterfly Matt Barbershop egy nyugodt, igényes barber szalon,
+                        ahol előzetes időpontfoglalással tudunk fogadni.
+                    </p>
+
+                    <div class="contact-card-list">
+                        <article class="contact-card">
+                            <span>Cím</span>
+                            <h3>Budapest, Barber utca 12.</h3>
+                            <p>1052 Budapest, belvárosi környezetben</p>
+                        </article>
+
+                        <article class="contact-card">
+                            <span>Telefon</span>
+                            <h3><a href="tel:+3612345678">+36 1 234 5678</a></h3>
+                            <p>Hívj minket nyitvatartási időben.</p>
+                        </article>
+
+                        <article class="contact-card">
+                            <span>E-mail</span>
+                            <h3><a href="mailto:info@butterflymatt.hu">info@butterflymatt.hu</a></h3>
+                            <p>Foglalás, kérdés vagy módosítás esetén.</p>
+                        </article>
+                    </div>
+
+                    <div class="opening-hours">
+                        <h3>Nyitvatartás</h3>
+
+                        <div class="hours-row">
+                            <span>Hétfő</span>
+                            <strong>10:00 - 20:00</strong>
+                        </div>
+
+                        <div class="hours-row">
+                            <span>Kedd</span>
+                            <strong>10:00 - 20:00</strong>
+                        </div>
+
+                        <div class="hours-row">
+                            <span>Szerda</span>
+                            <strong>10:00 - 20:00</strong>
+                        </div>
+
+                        <div class="hours-row">
+                            <span>Csütörtök</span>
+                            <strong>10:00 - 20:00</strong>
+                        </div>
+
+                        <div class="hours-row">
+                            <span>Péntek</span>
+                            <strong>10:00 - 20:00</strong>
+                        </div>
+
+                        <div class="hours-row">
+                            <span>Szombat</span>
+                            <strong>10:00 - 16:00</strong>
+                        </div>
+
+                        <div class="hours-row closed">
+                            <span>Vasárnap</span>
+                            <strong>Zárva</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="booking-form-wrapper">
+                    <form class="booking-form" id="bookingForm">
+                        <p class="section-label">Időpontfoglalás</p>
+                        <h2>Foglalási kérés</h2>
+                        <p>
+                            Ez egy demo űrlap, ezért tényleges üzenetet még nem küld.
+                            A JavaScript résznél majd adunk hozzá visszajelzést.
+                        </p>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Név</label>
+                                <input type="text" id="name" name="name" placeholder="Pl. Kovács Máté" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Telefonszám</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+36 30 123 4567" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail cím</label>
+                            <input type="email" id="email" name="email" placeholder="email@pelda.hu" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service">Szolgáltatás</label>
+                                <select id="service" name="service" required>
+                                    <option value="">Válassz szolgáltatást</option>
+                                    <option value="ferfi-hajvagas">Férfi hajvágás</option>
+                                    <option value="skin-fade">Skin fade</option>
+                                    <option value="szakall">Szakálligazítás</option>
+                                    <option value="haj-szakall">Haj + szakáll</option>
+                                    <option value="borotvalas">Klasszikus borotválás</option>
+                                    <option value="gyerek">Gyerek hajvágás</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="barber">Barber</label>
+                                <select id="barber" name="barber">
+                                    <option value="">Mindegy / ajánljatok</option>
+                                    <option value="matt">Matt</option>
+                                    <option value="david">Dávid</option>
+                                    <option value="aron">Áron</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Preferált nap</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="time">Preferált napszak</label>
+                                <select id="time" name="time" required>
+                                    <option value="">Válassz napszakot</option>
+                                    <option value="morning">Délelőtt</option>
+                                    <option value="afternoon">Délután</option>
+                                    <option value="evening">Este</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Megjegyzés</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Pl. skin fade-et szeretnék, oldalt rövidebbre, felül hosszabban hagyva."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary form-submit">Foglalási kérés elküldése</button>
+
+                        <p class="form-message" id="formMessage"></p>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="map-section section-padding">
+            <div class="container">
+                <div class="map-card">
+                    <div class="map-placeholder">
+                        <div>
+                            <p class="section-label">Térkép</p>
+                            <h2>Budapest, Barber utca 12.</h2>
+                            <p>
+                                Ide később be lehet illeszteni egy Google Maps iframe-et.
+                                Most demo placeholderként hagyjuk meg.
+                            </p>
+                            <a href="https://www.google.com/maps" target="_blank" class="btn btn-secondary">Útvonaltervezés</a>
+                        </div>
+                    </div>
+
+                    <div class="map-info">
+                        <h3>Érkezés előtt</h3>
+                        <ul class="check-list">
+                            <li>Érdemes 5 perccel korábban érkezni.</li>
+                            <li>Ha késel, kérjük jelezd telefonon.</li>
+                            <li>Referencia képet nyugodtan hozhatsz.</li>
+                            <li>Ha nem tudod pontosan, mit szeretnél, segítünk választani.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-faq section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-label">Foglalás előtt</p>
+                    <h2>Gyakori kérdések</h2>
+                    <p>
+                        Pár hasznos információ, mielőtt időpontot kérsz.
+                    </p>
+                </div>
+
+                <div class="faq-grid">
+                    <article class="faq-item">
+                        <h3>Mikor kapok visszajelzést?</h3>
+                        <p>
+                            Általában még aznap válaszolunk, nyitvatartási időben pedig sokszor gyorsabban is.
+                        </p>
+                    </article>
+
+                    <article class="faq-item">
+                        <h3>Lehet konkrét barberhez foglalni?</h3>
+                        <p>
+                            Igen. Az űrlapon kiválaszthatod Mattet, Dávidot vagy Áront,
+                            de ránk is bízhatod az ajánlást.
+                        </p>
+                    </article>
+
+                    <article class="faq-item">
+                        <h3>Mi történik, ha nem tudom, melyik szolgáltatást válasszam?</h3>
+                        <p>
+                            Írd le röviden, mit szeretnél. Segítünk eldönteni, hogy hajvágás,
+                            skin fade vagy haj + szakáll csomag lenne a legjobb.
+                        </p>
+                    </article>
+
+                    <article class="faq-item">
+                        <h3>Van lehetőség időpont módosításra?</h3>
+                        <p>
+                            Igen, csak kérjük, jelezd időben telefonon vagy e-mailben,
+                            hogy más is le tudja foglalni a felszabadult időpontot.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="booking-section section-padding">
+            <div class="container booking-card">
+                <div>
+                    <p class="section-label">Közvetlen kapcsolat</p>
+                    <h2>Inkább telefonálnál?</h2>
+                    <p>
+                        Ha gyorsan szeretnél egyeztetni, hívj minket nyitvatartási időben.
+                    </p>
+                </div>
+
+                <div class="booking-actions">
+                    <a href="tel:+3612345678" class="btn btn-primary">+36 1 234 5678</a>
+                    <a href="mailto:info@butterflymatt.hu" class="btn btn-secondary">E-mail küldése</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">Butterfly Matt Barbershop</a>
+                <p>
+                    Prémium férfi hajvágás, szakálligazítás és barber szolgáltatások
+                    nyugodt, igényes környezetben.
+                </p>
+            </div>
+
+            <div>
+                <h3>Oldalak</h3>
+                <ul>
+                    <li><a href="services.html">Szolgáltatások</a></li>
+                    <li><a href="pricing.html">Árak</a></li>
+                    <li><a href="barbers.html">Barberek</a></li>
+                    <li><a href="gallery.html">Galéria</a></li>
+                    <li><a href="contact.html">Kapcsolat</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Nyitvatartás</h3>
+                <ul>
+                    <li>Hétfő - Péntek: 10:00 - 20:00</li>
+                    <li>Szombat: 10:00 - 16:00</li>
+                    <li>Vasárnap: Zárva</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Kapcsolat</h3>
+                <ul>
+                    <li>Budapest, Barber utca 12.</li>
+                    <li><a href="tel:+3612345678">+36 1 234 5678</a></li>
+                    <li><a href="mailto:info@butterflymatt.hu">info@butterflymatt.hu</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Butterfly Matt Barbershop. Minden jog fenntartva.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

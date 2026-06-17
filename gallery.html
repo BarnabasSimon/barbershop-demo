@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galéria | Butterfly Matt Barbershop</title>
+    <meta name="description" content="Nézd meg a Butterfly Matt Barbershop galériáját: hajvágások, skin fade munkák, szakálligazítás, klasszikus borotválás és prémium szalonhangulat.">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span class="logo-mark">B</span>
+                <span class="logo-text">Butterfly Matt</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Menü megnyitása">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="services.html">Szolgáltatások</a></li>
+                <li><a href="pricing.html">Árak</a></li>
+                <li><a href="barbers.html">Barberek</a></li>
+                <li><a href="gallery.html" class="active">Galéria</a></li>
+                <li><a href="contact.html">Kapcsolat</a></li>
+            </ul>
+
+            <a href="contact.html" class="nav-cta">Időpontfoglalás</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-hero section-padding">
+            <div class="container page-hero-grid">
+                <div class="page-hero-content">
+                    <p class="section-label">Galéria</p>
+                    <h1>Munkák, részletek és szalonhangulat</h1>
+                    <p>
+                        Egy barber szalon hangulatát nem csak a kész frizurák adják.
+                        A részletek, az eszközök, a fények és a munkafolyamat ugyanúgy részei az élménynek.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="contact.html" class="btn btn-primary">Időpontot foglalok</a>
+                        <a href="services.html" class="btn btn-secondary">Szolgáltatások</a>
+                    </div>
+                </div>
+
+                <div class="page-hero-image">
+                    <img src="images/skin-fade.png" alt="Friss skin fade hajvágás részletképe">
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-label">Képek</p>
+                    <h2>Betekintés a Butterfly Matt világába</h2>
+                    <p>
+                        Válogatás hajvágásokról, szakálligazításról, klasszikus barber pillanatokról
+                        és a szalon prémium, sötét hangulatáról.
+                    </p>
+                </div>
+
+                <div class="gallery-filter">
+                    <button class="filter-btn active" data-filter="all">Összes</button>
+                    <button class="filter-btn" data-filter="hair">Hajvágás</button>
+                    <button class="filter-btn" data-filter="beard">Szakáll</button>
+                    <button class="filter-btn" data-filter="shop">Szalon</button>
+                    <button class="filter-btn" data-filter="details">Részletek</button>
+                </div>
+
+                <div class="gallery-grid full-gallery">
+                    <article class="gallery-item" data-category="shop">
+                        <img src="images/hero-barber.png" alt="Barber hajvágás közben prémium szalonban">
+                        <div class="gallery-overlay">
+                            <h3>Barber munka közben</h3>
+                            <p>Nyugodt tempó, pontos mozdulatok és igényes környezet.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item tall" data-category="shop">
+                        <img src="images/interior.png" alt="Butterfly Matt Barbershop sötét prémium szalonbelső">
+                        <div class="gallery-overlay">
+                            <h3>Szalonbelső</h3>
+                            <p>Sötét tónusok, meleg fények és letisztult barber hangulat.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="hair">
+                        <img src="images/haircut.png" alt="Férfi hajvágás közbeni pillanat">
+                        <div class="gallery-overlay">
+                            <h3>Férfi hajvágás</h3>
+                            <p>Klasszikus és modern fazonok személyre szabva.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="beard">
+                        <img src="images/beard-trim.png" alt="Szakálligazítás barber szalonban">
+                        <div class="gallery-overlay">
+                            <h3>Szakálligazítás</h3>
+                            <p>Forma, kontúr és ápolt befejezés.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item wide" data-category="hair">
+                        <img src="images/skin-fade.png" alt="Skin fade hajvágás részletképe">
+                        <div class="gallery-overlay">
+                            <h3>Skin fade</h3>
+                            <p>Tiszta átmenetek, éles kontúrok és friss megjelenés.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="beard">
+                        <img src="images/classic-shave.png" alt="Klasszikus borotválás barber szalonban">
+                        <div class="gallery-overlay">
+                            <h3>Klasszikus borotválás</h3>
+                            <p>Forró törölköző, precíz borotválás és nyugodt élmény.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="details">
+                        <img src="images/tools.png" alt="Barber eszközök prémium munkaállomáson">
+                        <div class="gallery-overlay">
+                            <h3>Eszközök és részletek</h3>
+                            <p>Rendezett munkaállomás, tiszta eszközök, prémium érzet.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item tall" data-category="shop">
+                        <img src="images/barber-matt.png" alt="Matt barber portréja">
+                        <div class="gallery-overlay">
+                            <h3>Matt</h3>
+                            <p>Vezető barber, klasszikus férfi fazonok és szakállformázás.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="hair">
+                        <img src="images/barber-david.png" alt="Dávid barber portréja">
+                        <div class="gallery-overlay">
+                            <h3>Dávid</h3>
+                            <p>Fade specialista, modern átmenetek és karakteres vágások.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="beard">
+                        <img src="images/barber-aron.png" alt="Áron barber portréja">
+                        <div class="gallery-overlay">
+                            <h3>Áron</h3>
+                            <p>Letisztult fazonok, szakálligazítás és nyugodt munkastílus.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-text-section section-padding">
+            <div class="container text-columns">
+                <div>
+                    <p class="section-label">Stílus</p>
+                    <h2>Nem túlzás, hanem igényesség</h2>
+                </div>
+
+                <div>
+                    <p>
+                        A Butterfly Matt Barbershop vizuális világa sötét, elegáns és visszafogott.
+                        Nem harsány reklámhangulatot szeretnénk, hanem olyan környezetet,
+                        ahol a vendég érzi, hogy figyelmet kap.
+                    </p>
+                </div>
+
+                <div>
+                    <p>
+                        A képek is ezt az irányt mutatják: precíz munkafolyamatok, rendezett eszközök,
+                        természetes barber pillanatok és olyan szalonhangulat, ami egyszerre modern és időtálló.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="before-after-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-label">Munkáink</p>
+                    <h2>Mire figyelünk egy vágásnál?</h2>
+                    <p>
+                        Egy jó frizura nem csak az első fotón mutat jól. Fontos, hogy a forma,
+                        az átmenet és a kontúr később is rendezett maradjon.
+                    </p>
+                </div>
+
+                <div class="focus-grid">
+                    <article class="focus-card">
+                        <span>01</span>
+                        <h3>Átmenetek</h3>
+                        <p>
+                            A fade akkor működik igazán, ha az átmenet tiszta,
+                            fokozatos és nem látszik benne kemény vonal.
+                        </p>
+                    </article>
+
+                    <article class="focus-card">
+                        <span>02</span>
+                        <h3>Kontúrok</h3>
+                        <p>
+                            A hajvonal, szakállvonal és nyakvonal apró részletnek tűnik,
+                            de ezek adják meg a friss, rendezett hatást.
+                        </p>
+                    </article>
+
+                    <article class="focus-card">
+                        <span>03</span>
+                        <h3>Forma</h3>
+                        <p>
+                            A fazont az arcformához, hajtípushoz és napi rutinhoz igazítjuk,
+                            hogy ne csak a szalonban nézzen ki jól.
+                        </p>
+                    </article>
+
+                    <article class="focus-card">
+                        <span>04</span>
+                        <h3>Összhatás</h3>
+                        <p>
+                            Haj, szakáll, kontúr és formázás együtt adja meg azt a megjelenést,
+                            ami miatt a végeredmény igényesnek hat.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="instagram-style-section section-padding">
+            <div class="container instagram-card">
+                <div>
+                    <p class="section-label">Inspiráció</p>
+                    <h2>Hozhatsz referencia képet is</h2>
+                    <p>
+                        Ha van olyan frizura vagy szakállforma, ami tetszik, nyugodtan mutasd meg.
+                        Nem másoljuk vakon, hanem megnézzük, hogyan lehet a te hajadhoz,
+                        arcformádhoz és stílusodhoz igazítani.
+                    </p>
+                </div>
+
+                <div class="mini-gallery">
+                    <img src="images/haircut.png" alt="Hajvágás inspiráció">
+                    <img src="images/skin-fade.png" alt="Skin fade inspiráció">
+                    <img src="images/beard-trim.png" alt="Szakáll inspiráció">
+                </div>
+            </div>
+        </section>
+
+        <section class="booking-section section-padding">
+            <div class="container booking-card">
+                <div>
+                    <p class="section-label">Foglalás</p>
+                    <h2>Tetszik a hangulat?</h2>
+                    <p>
+                        Foglalj időpontot, és segítünk olyan fazont választani,
+                        ami nem csak jól néz ki, hanem hozzád is illik.
+                    </p>
+                </div>
+
+                <div class="booking-actions">
+                    <a href="contact.html" class="btn btn-primary">Időpontot kérek</a>
+                    <a href="pricing.html" class="btn btn-secondary">Árak megtekintése</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">Butterfly Matt Barbershop</a>
+                <p>
+                    Prémium férfi hajvágás, szakálligazítás és barber szolgáltatások
+                    nyugodt, igényes környezetben.
+                </p>
+            </div>
+
+            <div>
+                <h3>Oldalak</h3>
+                <ul>
+                    <li><a href="services.html">Szolgáltatások</a></li>
+                    <li><a href="pricing.html">Árak</a></li>
+                    <li><a href="barbers.html">Barberek</a></li>
+                    <li><a href="gallery.html">Galéria</a></li>
+                    <li><a href="contact.html">Kapcsolat</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Nyitvatartás</h3>
+                <ul>
+                    <li>Hétfő - Péntek: 10:00 - 20:00</li>
+                    <li>Szombat: 10:00 - 16:00</li>
+                    <li>Vasárnap: Zárva</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Kapcsolat</h3>
+                <ul>
+                    <li>Budapest, Barber utca 12.</li>
+                    <li><a href="tel:+3612345678">+36 1 234 5678</a></li>
+                    <li><a href="mailto:info@butterflymatt.hu">info@butterflymatt.hu</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Butterfly Matt Barbershop. Minden jog fenntartva.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
